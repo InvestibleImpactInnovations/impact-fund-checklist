@@ -132,7 +132,8 @@ function view(n){
   '<p>As ESG investing grew, many providers launched standard ESG funds. They competed mostly on price &amp; popular planet themes, and kept building around the same well-known sustainable large caps.</p>'+
   '<p>The book notes that competition on impact quality is hard to find: few funds are built around <b><em>Do Good Impact</em></b>, People &amp; Prosperity, <em>basic needs</em> or <em>impact tech</em>, or they are not <em>inclusive</em> for retail investors.</p>'+
   '<div class="card lime"><b>Your job:</b> learn to tell a real impact fund from a label, in three rounds.</div>'+
-  '<div class="spacer"></div><button class="btn green go" onclick="next()">Round 1: Choose the characteristic</button></div>';
+  '<div class="spacer"></div><button class="btn green go" onclick="next()">Round 1: Choose the characteristic</button>'+
+  '<div class="fine">Updated for 2026: two new checks, <b>SFDR category</b> and <b>sector check</b>. SFDR 2.0, the EU\u2019s new fund categories, was provisionally agreed in November 2026 and is not yet in force. Until it applies, the current Article 8 and 9 rules stay.</div></div>';
  if(n==='r1'){var c=R1[S.i],a=S.picked['r1'+S.i];
   var h='<div class="fade"><div class="kicker">Round 1 &middot; Choose the characteristic &middot; '+(S.i+1)+'/8</div><h2>Which <span class="g">side</span> is it?</h2>'+
    '<p class="small">A fund shows this characteristic. Tap the label that fits.</p><div class="card"><p style="margin:0">'+c.t+'</p></div>';
@@ -168,7 +169,7 @@ function view(n){
    '<a class="btn lime" href="https://wa.me/?text='+encodeURIComponent(SHARE_TEXT+' '+shareUrl())+'" target="_blank" rel="noopener" onclick="cnt(\'share\')">Share with a friend</a>'+
    '<div style="height:8px"></div><button class="btn green" onclick="share()">Copy link</button><p id="copied" class="small" style="margin:6px 0 0;text-align:center"></p>'+
    '<div style="height:6px"></div><button class="btn ghost" onclick="restart()">Play again</button>'+
-   '<div class="fine">Educational game based on '+SOURCE+'. Not investment advice: always check a fund’s own documents. Numbers in Round 2 are made up. The ebook’s data and examples date from 2016–2018, when it was written. The market has changed since.</div></div>'}
+   '<div class="fine">Educational game based on '+SOURCE+'. Not investment advice: always check a fund’s own documents. Numbers in Round 2 are made up. The ebook’s data and examples date from 2016–2018, when it was written. The market has changed since. SFDR 2.0 was provisionally agreed in November 2026 and is not yet in force.</div></div>'}
  return ''}
 
 /* ---------- logic ---------- */
