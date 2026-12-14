@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impact Fund Checklist: can you screen a real impact ETF?</title>
+<meta name="claude:search" content="A short mobile-friendly quiz game in three rounds about screening impact investment funds and ETFs with a seven-question checklist: finance first or impact first, paper or practice, progress or promise. Includes a tool to screen your own ETF. Pale blue and grass green look.">
+<meta name="description" content="Three rounds, five minutes: learn the Impact Investment Fund Checklist, then screen your own ETF. Based on Tool 9 of the Impact Investing NL e-book by Alcanne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--green:#0a9a1a;--lime:#d3df5a;--blue:#bfe3f5;--blue2:#a9d8f0;--white:#fff;--coral:#e8735a;--muted:#455a64}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;color:var(--ink);font-family:'Roboto',Arial,sans-serif}
+body{min-height:100dvh;background:
+ radial-gradient(circle at 20% 10%,#d6eefb 0,transparent 45%),radial-gradient(circle at 85% 40%,#9fd2ee 0,transparent 50%),radial-gradient(circle at 30% 80%,#b0dcf3 0,transparent 50%),var(--blue)}
+.bar{position:fixed;left:0;top:0;bottom:0;width:14px;background:var(--green);border-left:3px solid #000;z-index:2}
+.bar::after{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background:repeating-linear-gradient(to bottom,transparent 0 11px,#bfe3f5 11px 14px)}
+#grass{position:fixed;left:14px;right:0;bottom:0;height:90px;z-index:0;pointer-events:none}
+.app{position:relative;z-index:1;max-width:460px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;padding:14px 18px calc(16px + env(safe-area-inset-bottom)) 30px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.hand{font-family:'Roboto',Arial,sans-serif;font-style:italic;font-weight:500;font-size:14px}
+.dots{display:flex;gap:6px}.dots i{width:12px;height:12px;border-radius:50%;border:2px solid #7d9aa8}
+.dots i.on{background:var(--green);border-color:var(--green)}.dots i.now{background:#1f86c7;border-color:#1f86c7}
+main{flex:1;display:flex;flex-direction:column}
+h1,h2,.stack{font-family:'Roboto Condensed','Arial Narrow',Arial,sans-serif;font-weight:700;text-transform:uppercase}
+h1{font-size:40px;line-height:1;margin:4px 0 6px}h1 .g{color:var(--green)}
+h2{font-size:27px;line-height:1.05;margin:4px 0 8px}h2 .g{color:var(--green)}
+p{font-size:16px;line-height:1.4;margin:0 0 10px}
+.small{font-size:13px;color:var(--muted);line-height:1.35}
+.kicker{font-family:'Roboto Condensed',Arial,sans-serif;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:2px}
+.spacer{flex:1;min-height:6px}
+.items{font-style:italic;font-weight:500;font-size:14px;line-height:1.5;margin:2px 0 12px}
+.btn{appearance:none;border:0;border-radius:12px;padding:15px 16px;font:700 18px 'Roboto Condensed',Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;width:100%;background:var(--ink);color:#fff;display:block;text-align:center;text-decoration:none}
+.btn.green{background:var(--green)}.btn.ghost{background:rgba(255,255,255,.7);color:var(--ink);border:2px solid var(--ink)}
+.btn.lime{background:#1f86c7;color:#fff}
+.btn[disabled]{opacity:.4}
+.btn.go{position:sticky;bottom:6px;z-index:6;box-shadow:0 0 0 8px rgba(191,227,245,.95)}
+.row{display:flex;gap:10px}.row .btn{flex:1}
+.card{background:rgba(255,255,255,.88);border:2px solid var(--ink);border-radius:16px;padding:14px 16px;margin:8px 0}
+.card.lime{background:#8ec9ea;border-color:#4fa6d6}
+em{font-style:italic}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:13px 14px;margin:7px 0;font:italic 500 16px/1.25 'Roboto',Arial,sans-serif;color:var(--ink);cursor:pointer}
+.opt.right{background:var(--green);color:#fff;border-color:var(--green)}.opt.wrong{background:var(--coral);border-color:var(--coral)}
+.fb{border-radius:12px;padding:11px 14px;margin:8px 0;font-size:15px;line-height:1.35}
+.fb.ok{background:var(--green);color:#fff}.fb.no{background:var(--coral);color:#111}
+.qname{font-family:'Roboto Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:20px;line-height:1.05}
+.fund{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.nums{font-size:15px;line-height:1.5}
+.tg{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:10px 12px;margin:7px 0;font:400 15px/1.3 'Roboto',Arial,sans-serif;color:var(--ink);cursor:pointer}
+.tg b{display:block;font-family:'Roboto Condensed',Arial,sans-serif;font-size:17px;text-transform:uppercase;letter-spacing:.02em}
+.tg i{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.tg.on{background:var(--green);color:#fff;border-color:var(--green)}.tg.on i{color:#e6f5e8}
+.tg .mk{float:right;font-weight:700;font-size:18px}
+.score{font-family:'Roboto Condensed',Arial,sans-serif;font-weight:700;font-size:64px;line-height:1;color:var(--green)}
+.fine{margin-top:12px;font-size:11.5px;color:var(--muted);line-height:1.35}
+a{color:#0a6a14;font-weight:700}
+.fade{animation:f .25s ease}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-height:700px){h1{font-size:32px}p{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<div id="grass"></div>
+<div class="app">
+  <div class="top"><div class="hand">@Alcanne</div><div class="dots" id="dots"></div></div>
+  <main id="main"></main>
+</div>
+<script>
+/* ---------- CONFIG ---------- */
+var GOATCOUNTER_CODE = "";   /* leave empty = no counting */
+if (GOATCOUNTER_CODE){ var gs=document.createElement('script'); gs.async=true; gs.src='//gc.zgo.at/count.js'; gs.setAttribute('data-goatcounter','https://'+GOATCOUNTER_CODE+'.goatcounter.com/count'); document.head.appendChild(gs); }
+var SHARE_TEXT = "Can you tell a real impact fund from a label? 7 questions to screen an ETF (free game, 5 minutes)";
+var SHARE_URL = "";
+var SOURCE = "Tool 9, Impact Investment Fund Checklist, Impact Investing NL e-book, pp. 80-81";
+
+/* grass */
+(function(){var w=900,h=90,s='<svg viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" width="100%" height="100%"><g fill="#2cb82c" opacity=".9">';
+ var seed=7;function r(){seed=(seed*9301+49297)%233280;return seed/233280}
+ for(var i=0;i<70;i++){var x=r()*w,ht=30+r()*55,lean=(r()-.5)*40,bw=4+r()*6;
+  s+='<path d="M'+(x-bw)+' '+h+' Q'+(x+lean*.3)+' '+(h-ht*.6)+' '+(x+lean)+' '+(h-ht)+' Q'+(x+bw*.4+lean*.4)+' '+(h-ht*.5)+' '+(x+bw)+' '+h+'Z"/>';}
+ s+='</g></svg>';document.getElementById('grass').innerHTML=s;})();
+
+/* ---------- state ---------- */
+var S={step:0,score:0,i:0,picked:{},tool:[0,0,0,0,0,0,0,0,0,0],toolDone:false};
+var STEPS=['intro1','intro2','r1','r1done','r2','r2done','r3','end'];
+var ROUND_OF={r1:1,r1done:1,r2:2,r2done:2,r3:3,end:3};
+var $main=document.getElementById('main'),$dots=document.getElementById('dots');
+function go(n){S.step=STEPS.indexOf(n);S.i=0;render();window.scrollTo(0,0)}
+function next(){S.step++;S.i=0;render();window.scrollTo(0,0)}
+function renderDots(){var r=ROUND_OF[STEPS[S.step]]||0,h='';for(var k=1;k<=3;k++)h+='<i class="'+(k<r?'on':(k===r?'now':''))+'"></i>';$dots.innerHTML=r?h:''}
+
+/* ---------- data (from Tool 9) ---------- */
+var R1=[
+ {t:'The fund uses <b><em>&ldquo;impact&rdquo;</em></b> in its name, but shows no pre-defined, measurable impact objective.',o:['Label only','Category &amp; impact theory'],a:0,e:'Label only. Under the SFDR 2.0 deal (provisional, Nov 2026, not yet law), &ldquo;impact&rdquo; is reserved for Transition or Sustainable funds with a pre-defined, positive, measurable impact objective &amp; an impact theory. Until it applies, check the fund\u2019s own documents.'},
+ {t:'The top holdings are the usual sustainable <em>&ldquo;darling&rdquo;</em> large caps.',o:['Impact First','Finance First'],a:1,e:'Finance First. An <em>impact-first</em> fund holds mid, small &amp; micro caps in impact sectors, where <em>flexibility, niche marketing</em> &amp; <em>disruptive innovation</em> can speed markets up.'},
+ {t:'Impact is judged on the progress of real action programmes.',o:['Paper','Practice'],a:1,e:'Practice. Paper means impact rests on written policy. Practice means actions you can see or build on.'},
+ {t:'An existing <em>white label</em> product is relaunched to keep current clients.',o:['Inclusive &amp; Competitive','White label copy'],a:1,e:'A copy. A real alternative is affordable for small investors, low in cost, and clearly different from existing products.'},
+ {t:'Ambitions are raised over time, with impact incentives &amp; intensification.',o:['(R)Evolutionary','Inert'],a:0,e:'(R)Evolutionary. Alcanne once switched from a low carbon ETF to a carbon ETF of companies with -75% emission ambitions.'},
+ {t:'The index concentrates on <em>basic-needs</em> sectors &amp; <em>impact tech</em>.',o:['Broad','Basic'],a:1,e:'Basic. <em>Basic needs</em> &amp; <em>impact tech</em> make impact accessible and speed up impact investing.'},
+ {t:'Besides the planet themes, the fund also takes people themes on board.',o:['Planet only','People as well'],a:1,e:'People as well. A fund stuck on standard planet themes misses the people side of the SDGs.'},
+ {t:'It makes impact claims, but no relevant KPI is measured for the core activities.',o:['Progress','Promise'],a:1,e:'Promise, and possibly impact washing. Progress means KPIs that fit each sector are measured. CO2 is not relevant everywhere.'}
+];
+var R2=[
+ {n:'Fund A',imp:12,fail:4,pass:true,e:'Pass. Sustainable impact exposure (12%) is greater than SRI-fail exposure (4%): net impact is positive.'},
+ {n:'Fund B',imp:3,fail:9,pass:false,e:'Fail. It holds more companies that fail SRI screening (9%) than sustainable impact (3%).'},
+ {n:'Fund C',imp:6,fail:6,pass:false,e:'Fail. Equal is not enough. The impact exposure must be greater than the SRI-fail exposure.'}
+];
+var TOOL=[
+ ['SFDR check','Which SFDR category does the fund hold, and does it use the impact label with an impact theory?','Check the fund\u2019s disclosures for the category and, for \u201cimpact\u201d, the pre-set impact theory.'],
+ ['Sector check','Is the fund\u2019s sector mix different from the regular market index, or is it mostly big tech under a green label?','Look at the top holdings and sector weights in the fund\u2019s factsheet.'],
+ ['Impact First','Mid, small &amp; micro caps in impact sectors, not just darling large caps?','Check top holdings and total allocation.'],
+ ['Inclusive &amp; Competitive','Low cost for small investors, and really different from existing products?','Compare fees and features.'],
+ ['Broad or Basic','Does the index focus on <em>basic-needs</em> sectors &amp; <em>impact tech</em>?','Check the sectors in the index.'],
+ ['People as well','Does it take people themes on board, not only planet themes?','Look at the fund’s themes.'],
+ ['Practice','Impact judged on action programmes, not only on written policy?','Look for progress you can follow.'],
+ ['(R)Evolutionary','Are ambitions raised over time, with impact incentives?','Compare the fund’s past and present aims.'],
+ ['Progress','Relevant KPIs measured for the core activities, no impact washing?','Is the KPI relevant for the sector?'],
+ ['Bonus: impact-dedicated issuer','Does the issuer have impact expertise and a track record?','Who runs it, and for how long?']
+];
+
+/* ---------- screens ---------- */
+function view(n){
+ if(n==='intro1')return '<div class="fade"><div class="kicker">A 5-minute game</div><h1>Impact fund <span class="g">checklist</span></h1>'+
+  '<p class="items">&middot; Inclusive &amp; Competitive &middot; Broad or Basic &middot; People or Planet &middot; Paper or Practice &middot; (R)Evolutionary or Inert &middot; Impact First or Finance First &middot; Progress or Promise &middot;</p>'+
+  '<p>Funds &amp; ETFs call themselves <b><em>&ldquo;impact&rdquo;</em></b> all the time. Few pass a closer look.</p>'+
+  '<p>Check the SFDR category, look at the 7 questions, then screen an ETF or fund of your own.</p>'+
+  '<div class="spacer"></div><button class="btn green go" onclick="next()">Play</button>'+
+  '<div class="fine">Free. Based on '+SOURCE+'. Educational, not investment advice.</div></div>';
+ if(n==='intro2')return '<div class="fade"><div class="kicker">Why a checklist?</div><h2>Old wine in <span class="g">new bottles</span></h2>'+
+  '<p>As ESG investing grew, many providers launched standard ESG funds. They competed mostly on price &amp; popular planet themes, and kept building around the same well-known sustainable large caps.</p>'+
+  '<p>The book notes that competition on impact quality is hard to find: few funds are built around <b><em>Do Good Impact</em></b>, People &amp; Prosperity, <em>basic needs</em> or <em>impact tech</em>, or they are not <em>inclusive</em> for retail investors.</p>'+
+  '<div class="card lime"><b>Your job:</b> learn to tell a real impact fund from a label, in three rounds.</div>'+
+  '<div class="spacer"></div><button class="btn green go" onclick="next()">Round 1: Choose the characteristic</button></div>';
+ if(n==='r1'){var c=R1[S.i],a=S.picked['r1'+S.i];
+  var h='<div class="fade"><div class="kicker">Round 1 &middot; Choose the characteristic &middot; '+(S.i+1)+'/8</div><h2>Which <span class="g">side</span> is it?</h2>'+
+   '<p class="small">A fund shows this characteristic. Tap the label that fits.</p><div class="card"><p style="margin:0">'+c.t+'</p></div>';
+  for(var k=0;k<2;k++){var cl='opt';if(a!==undefined){if(k===c.a)cl+=' right';else if(k===a)cl+=' wrong'}
+   h+='<button class="'+cl+'" '+(a!==undefined?'disabled':'onclick="r1('+k+')"')+'>'+c.o[k]+'</button>'}
+  if(a===undefined)h+='<div class="spacer"></div><button class="btn go" disabled>Tap a label to continue</button>';
+  else h+='<div class="fb '+(a===c.a?'ok':'no')+'"><b>'+(a===c.a?'Right. ':'Not quite. ')+'</b>'+c.e+'</div><div class="spacer"></div><button id="nextbtn" class="btn green go" onclick="r1next()">'+(S.i<7?'Next characteristic':'Continue')+'</button>';
+  return h+'<div class="fine">Source: '+SOURCE+'.</div></div>'}
+ if(n==='r1done')return '<div class="fade"><div class="kicker">Round 1 done</div><h2>You scored <span class="g">'+S.r1+' of 8</span></h2>'+
+  '<div class="card lime">The signals to look for: Impact First, Practice, Basic needs, People as well, (R)Evolutionary, Progress, and a product that is truly Inclusive &amp; Competitive. Next, numbers.</div>'+
+  '<div class="spacer"></div><button class="btn green go" onclick="next()">Round 2: Read the numbers</button></div>';
+ if(n==='r2'){var f=R2[S.i],a=S.picked['r2'+S.i];
+  var h='<div class="fade"><div class="kicker">Round 2 &middot; Read the numbers &middot; '+(S.i+1)+'/3</div><h2>Is the net impact <span class="g">positive?</span></h2>'+
+   '<p class="small">Pass only if sustainable impact exposure is greater than exposure to companies that fail SRI screening. The numbers here are made up.</p>'+
+   '<div class="card"><div class="qname">'+f.n+'</div><div class="nums">Sustainable impact exposure: <b>'+f.imp+'%</b><br>SRI-fail screening exposure: <b>'+f.fail+'%</b></div></div>';
+  if(a===undefined)h+='<div class="row"><button class="btn green" onclick="r2(true)">Pass</button><button class="btn ghost" onclick="r2(false)">Fail</button></div>';
+  else h+='<div class="fb '+(a===f.pass?'ok':'no')+'"><b>'+(a===f.pass?'Right. ':'Not quite. ')+'</b>'+f.e+'</div><div class="spacer"></div><button id="nextbtn" class="btn green go" onclick="r2next()">'+(S.i<2?'Next fund':'Continue')+'</button>';
+  return h+'<div class="fine">The ebook points to MSCI ESG data on etf.com for these two figures (Impact Investing NL e-book).</div></div>'}
+ if(n==='r2done')return '<div class="fade"><div class="kicker">Round 2 done</div><h2>You scored <span class="g">'+S.r2+' of 3</span></h2>'+
+  '<div class="card lime">The book observes that even some <b><em>&ldquo;impact&rdquo;</em></b> ETFs showed less sustainable impact exposure than exposure to holdings that fail SRI screening. Check the data, not the name.</div>'+
+  '<div class="spacer"></div><button class="btn green go" onclick="next()">Round 3: Screen your ETF</button></div>';
+ if(n==='r3'){var h='<div class="fade"><div class="kicker">Round 3 &middot; Your turn</div><h2>Screen <span class="g">your ETF</span></h2>'+
+   '<p class="small">Think of an ETF you hold or consider. Tap every question it passes. Not scored.</p>';
+  for(var k=0;k<TOOL.length;k++){var on=S.tool[k];
+   h+='<button class="tg'+(on?' on':'')+'" onclick="tg('+k+')"><span class="mk">'+(on?'✓':'')+'</span><b>'+TOOL[k][0]+'</b>'+TOOL[k][1]+'<i>'+TOOL[k][2]+'</i></button>'}
+  return h+'<div class="spacer"></div><button class="btn green go" onclick="next()">See the verdict</button></div>'}
+ if(n==='end'){var tot=S.score,max=11,tag,line,t=0;for(var k=0;k<10;k++)t+=S.tool[k];
+  if(tot>=10){tag='Impact screener'}else if(tot>=7){tag='Rising screener'}else{tag='Just planted'}
+  var tv=t>=8?'Strong impact candidate. Check the data behind each tick.':(t>=5?'Mixed. Some real impact signals, some labels.':'Looks more like an ESG fund with an impact label.');
+  return '<div class="fade"><div class="kicker">Your result</div><div class="score">'+tot+'<span style="font-size:26px;color:var(--ink)">/'+max+'</span></div><h2>'+tag+'</h2>'+
+   '<div class="card"><div class="qname">Your ETF: '+t+' of 10</div><p style="margin:4px 0 0">'+tv+'</p></div>'+
+   '<div class="kicker" style="margin-top:6px">Play &amp; share</div>'+
+   '<a class="btn lime" href="https://wa.me/?text='+encodeURIComponent(SHARE_TEXT+' '+shareUrl())+'" target="_blank" rel="noopener" onclick="cnt(\'share\')">Share with a friend</a>'+
+   '<div style="height:8px"></div><button class="btn green" onclick="share()">Copy link</button><p id="copied" class="small" style="margin:6px 0 0;text-align:center"></p>'+
+   '<div style="height:6px"></div><button class="btn ghost" onclick="restart()">Play again</button>'+
+   '<div class="fine">Educational game based on '+SOURCE+'. Not investment advice: always check a fund’s own documents. Numbers in Round 2 are made up. The ebook’s data and examples date from 2016–2018, when it was written. The market has changed since.</div></div>'}
+ return ''}
+
+/* ---------- logic ---------- */
+function r1(k){S.picked['r1'+S.i]=k;if(k===R1[S.i].a){S.r1++;S.score++}render()}
+function r1next(){if(S.i<7){S.i++;render()}else next()}
+function r2(v){S.picked['r2'+S.i]=v;if(v===R2[S.i].pass){S.r2++;S.score++}render()}
+function r2next(){if(S.i<2){S.i++;render()}else next()}
+function tg(k){S.tool[k]=S.tool[k]?0:1;render()}
+function restart(){S={step:0,score:0,r1:0,r2:0,i:0,picked:{},tool:[0,0,0,0,0,0,0,0,0,0]};render()}
+S.r1=0;S.r2=0;
+function cnt(p){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:p,event:true})}catch(e){}}
+function shareUrl(){return SHARE_URL||location.href.split('#')[0]}
+function share(){cnt('share');var txt=SHARE_TEXT+' '+shareUrl(),el=document.getElementById('copied');
+ function d(ok){if(el)el.textContent=ok?'Link copied. Paste it to a friend.':'Copy this: '+txt}
+ try{navigator.clipboard.writeText(txt).then(function(){d(true)},function(){d(false)})}catch(e){d(false)}}
+function render(){renderDots();var y=window.scrollY;$main.innerHTML=view(STEPS[S.step]);
+ if(STEPS[S.step]==='r3')window.scrollTo(0,y);
+ var nb=document.getElementById('nextbtn');if(nb){setTimeout(function(){nb.scrollIntoView({block:'end',behavior:'smooth'})},60)}}
+render();
+</script>
+</body>
+</html>
